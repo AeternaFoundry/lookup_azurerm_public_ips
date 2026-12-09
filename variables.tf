@@ -7,6 +7,8 @@ Optional:
     - allocation_type
     - attachment_status
     - name_prefix
+    - timeouts (block):
+        - read (optional)
 EOT
 
   type = map(object({
@@ -14,6 +16,9 @@ EOT
     allocation_type     = optional(string)
     attachment_status   = optional(string)
     name_prefix         = optional(string)
+    timeouts = optional(object({
+      read = optional(string)
+    }))
   }))
 }
 
